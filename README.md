@@ -1,6 +1,6 @@
 # Superstore Business Analysis | Power BI
 
-\<p align="center">   \<img src="Super.png" width="100%" alt="Superstore Dashboard Preview"> \</p>
+![Executive Overview](Screenshots/Screenshot%202026-12-01%20143142.png)
 
 ## Overview
 
@@ -23,25 +23,25 @@ The objective is to transform raw retail data into meaningful insights that supp
 
 Provides a high-level overview of business performance, highlighting key performance indicators, trends, and essential business metrics.
 
-\<p align="center">   \<img src="Screenshots/Screenshot 2026-12-01 143142.png" width="100%" alt="Executive Overview"> \</p>
+![Executive Overview](Screenshots/Screenshot%202026-12-01%20143142.png)
 
 ### 02. Sales & Profitability
 
 Analyzes sales performance, profitability, product categories, and business trends to identify growth opportunities and areas requiring attention.
 
-\<p align="center">   \<img src="Screenshots/Screenshot 2026-12-01 143246.png" width="100%" alt="Sales and Profitability"> \</p>
+![Sales and Profitability](Screenshots/Screenshot%202026-12-01%20143246.png)
 
 ### 03. Customer Analytics
 
 Explores customer segments, purchasing behavior, and customer contribution to business performance.
 
-\<p align="center">   \<img src="Screenshots/Screenshot 2026-12-01 143256.png" width="100%" alt="Customer Analytics"> \</p>
+![Customer Analytics](Screenshots/Screenshot%202026-12-01%20143256.png)
 
 ### 04. Operations & Performance
 
 Evaluates operational performance, shipping modes, and relevant business factors affecting operational efficiency.
 
-\<p align="center">   \<img src="Screenshots/Screenshot 2026-12-01 143313.png" width="100%" alt="Operations and Performance"> \</p>
+![Operations and Performance](Screenshots/Screenshot%202026-12-01%20143313.png)
 
 ## Tools & Technologies
 
