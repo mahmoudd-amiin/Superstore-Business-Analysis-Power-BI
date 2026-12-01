@@ -1,7 +1,6 @@
 # Superstore Business Analysis | Power BI
 
-![Executive Overview](Screenshots/Screenshot%202026-12-01%20143142.png)
-
+![Superstore Dashboard Preview](Screenshots/Super.png)
 ## Overview
 
 This project presents an interactive Business Intelligence dashboard built using Power BI to analyze retail business performance across sales, profitability, customers, and operational activities.
